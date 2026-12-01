@@ -1,0 +1,15 @@
+# Sanal ortam: requirements.txt ile yeniden kurulur
+.venv/
+
+# Python'un otomatik oluşturduğu ara dosyalar
+__pycache__/
+*.pyc
+
+# Veri: Kaggle'dan indirilir (README'de anlatılacak), processed/ ise "python -m src.data" ile yeniden üretilir
+data/
+
+# Eğitilmiş modeller: büyük dosyalar, kodla yeniden üretilebilir
+models/
+
+# Jupyter'in otomatik yedekleri
+.ipynb_checkpoints/
